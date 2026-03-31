@@ -1,0 +1,25 @@
+{
+  "common": {
+    "ok": "OK",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry"
+  },
+  "tabs": {
+    "home": "Home"
+  },
+  "settings": {
+    "theme": {
+      "title": "Theme Settings",
+      "light": "Light Mode",
+      "dark": "Dark Mode",
+      "system": "System"
+    },
+    "language": {
+      "title": "Language Settings"
+    }
+  }
+}
