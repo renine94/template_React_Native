@@ -48,3 +48,6 @@ yarn-error.*
 # Build artifacts
 *.aab
 .keys/
+
+# etc
+.omc/
